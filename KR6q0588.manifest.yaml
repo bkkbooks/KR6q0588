@@ -1,0 +1,122 @@
+canonical_identifier: bkk:krp/KR6q0588/v1
+canonical_location: https://kanripo.org/bkk/KR6q0588/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 別牧純禪師語錄
+  identifiers:
+    alt_id:
+    - J40nB476
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J40/J40nB476.xml
+    old_id: J40nB476
+  edition:
+    short: bkk
+editions:
+- short: 嘉興
+  label: 嘉興
+  source_xml_id: wit.orig
+- short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0588_000.yaml, hash: 'sha256:85047da6fb636a9722741220df2026255ef31613fa6d55ce9b60ac392539a02c'}
+  - {seq: 1, filename: KR6q0588_001.yaml, hash: 'sha256:3c7c8ec9079628a90741ad2a4f9c1386542574810cc652331c92e85238d0beb8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6q0588_001.markers.yaml, hash: 'sha256:fc6c58b19d71dabd52f7d128908f21e70177692bf2da9fc9c951855d3392d174'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0588_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 12507
+  label: 別牧純禪師語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住全州南源洪聖寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-2
+    span:
+    - body
+    - 4188
+    - 4188
+  label: 三吾曹山集聖寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-3
+    span:
+    - body
+    - 5942
+    - 5942
+  label: 分座秉拂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-4
+    span:
+    - body
+    - 7434
+    - 7434
+  label: 機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-5
+    span:
+    - body
+    - 8584
+    - 8584
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-6
+    span:
+    - body
+    - 10075
+    - 10075
+  label: 頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0588_J_001-mulu-7
+    span:
+    - body
+    - 11456
+    - 11456
+  label: 行實
+  type: mulu
+  level: 1
+hash: sha256:c90a55e16a2667765171ebd6a49df6901c243cf31ac55e2353234fb5a9914af7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

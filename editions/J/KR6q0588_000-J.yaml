@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0588/j/v1/juan/0
+seq: 0
+front:
+  text: 序
+  hash: sha256:6f47a97d45b03124f1d03c53deceed3aa01689a5e20ba55b84a8a76683bac1fd
+  markers:
+  - {type: 序, offset: 0, content: 序, id: KR6q0588_J_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 別牧純禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J40/J40nB476.xml
+    old_id: J40nB476
+hash: sha256:85047da6fb636a9722741220df2026255ef31613fa6d55ce9b60ac392539a02c
