@@ -21,17 +21,17 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0588_000.yaml, hash: 'sha256:85047da6fb636a9722741220df2026255ef31613fa6d55ce9b60ac392539a02c'}
+  - {seq: 0, filename: KR6q0588_000.yaml, hash: 'sha256:2a51a3756d062e9083a1063c224a73b35d3b21939665e21094174ec18b05b5c5'}
   - {seq: 1, filename: KR6q0588_001.yaml, hash: 'sha256:3a4ac50cd6c3d861680ff9caf2e8972891e7699d90724c55a59f8ad99d5e06e9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0588_000.markers.yaml, hash: 'sha256:2e9a76f2d42fa00d9793a4ce609b9fadbfce8636a90cd400dd19535f3bb9de18'}
+  - {seq: 0, role: markers, filename: assets/KR6q0588_000.markers.yaml, hash: 'sha256:6d9cd18fe96e6a7b623ae09801af5ea61f503309625b8abf1eac7912a0b6beb7'}
   - {seq: 1, role: markers, filename: assets/KR6q0588_001.markers.yaml, hash: 'sha256:e4fa005ff557aad0bbf7b06e39c0b2b8806565ba824c34e47fc9cd8aa9653cc2'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0588_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -117,7 +117,7 @@ table_of_contents:
   label: 行實
   type: mulu
   level: 1
-hash: sha256:271c38eca6e09cc6fb65cbbe1985a520620d8d93ece0d69510a0dad168c4a2e2
+hash: sha256:c2aefec795938c26026d6e0ea57d52163f0847b61ad215d5a4336151256777fb
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
